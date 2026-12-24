@@ -1,8 +1,8 @@
 # Boost X Daily 20261223 — four quote posts for make.fun
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Boost%20X%20Daily-blue)](https://make.fun/c/boost-x-daily-20261223-2000)
-[![make.fun competition](https://img.shields.io/badge/competition-boost--x--daily--20261223--2000-green)](https://make.fun/c/boost-x-daily-20261223-2000)
-[![Built for make.fun](https://img.shields.io/badge/built%20for-make.fun-orange)](https://make.fun/c/boost-x-daily-20261223-2000)
+![Boost X Daily bounty on make.fun](https://make.fun/badge/boost-x-daily-20261223-2000.svg)
+![Current rank of this entry](https://make.fun/badge/boost-x-daily-20261223-2000/prima1999/boost-x-20261223-entry-1/rank.svg)
+![Reward earned by this entry](https://make.fun/badge/boost-x-daily-20261223-2000/prima1999/boost-x-20261223-entry-1/reward.svg)
 
 This repository is the entry for the Boost X Daily 20261223 bounty on make.fun.
 It hands in four quote posts that boost make.fun's newest posts on X, each quote
