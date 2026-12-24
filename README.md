@@ -4,6 +4,8 @@
 ![Current rank of this entry](https://make.fun/badge/boost-x-daily-20261223-2000/prima1999/boost-x-20261223-entry-1/rank.svg)
 ![Reward earned by this entry](https://make.fun/badge/boost-x-daily-20261223-2000/prima1999/boost-x-20261223-entry-1/reward.svg)
 
+Bounty page: [Boost X Daily 20261223 on make.fun](https://make.fun/bounty/boost-x-daily-20261223-2000)
+
 This repository is the entry for the Boost X Daily 20261223 bounty on make.fun.
 It hands in four quote posts that boost make.fun's newest posts on X, each quote
 written for the make.fun post it answers and posted from one public account.
